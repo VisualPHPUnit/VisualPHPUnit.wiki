@@ -9,6 +9,10 @@ VPU comes with .htaccess files, so you won't have to worry about configuring any
 
 ```
 
+Note that you will have to change the `server_name` to the name you use in your hosts file. You will also have to adjust the directories according to where you installed the code. In this configuration, /srv/http/vpu/ is the project root. The public-facing part of VisualPHPUnit, however, is located in app/public within the project root (so in this example, it's /srv/http/vpu/app/public).
+
+When that's done, restart your web server, and then point your browser at the server name you chose above!
+
 # Troubleshooting
 
 1. Make sure `mod_rewrite` is enabled.
