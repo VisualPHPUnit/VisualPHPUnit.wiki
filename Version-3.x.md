@@ -1,0 +1,1 @@
+Please see [README.md](https://github.com/VisualPHPUnit/VisualPHPUnit/blob/master/README.md).
