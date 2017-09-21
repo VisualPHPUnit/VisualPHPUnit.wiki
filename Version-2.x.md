@@ -1,0 +1,1 @@
+The pages in this section covers informations related to version 2.x of VisualPhpUnit.
