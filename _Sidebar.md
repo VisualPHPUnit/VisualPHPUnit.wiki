@@ -5,4 +5,4 @@
   - [Apache setup](https://github.com/VisualPHPUnit/VisualPHPUnit/wiki/Apache-setup)
   - [Nginx setup](https://github.com/VisualPHPUnit/VisualPHPUnit/wiki/Nginx-setup)
   - [Laravel setup](https://github.com/VisualPHPUnit/VisualPHPUnit/wiki/Laravel-setup)
-- [Version 3.x](https://github.com/VisualPHPUnit/VisualPHPUnit/wiki/Version-2.x)
+- [Version 3.x](https://github.com/VisualPHPUnit/VisualPHPUnit/wiki/Version-3.x)
